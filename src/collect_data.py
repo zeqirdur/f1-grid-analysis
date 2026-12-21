@@ -154,7 +154,8 @@ def collect_wikipedia():
         text = {k: cells[i].get_text(" ", strip=True) for k, i in idx.items()}
         rows.append({
             "wiki_circuit": text["circuit"],
-            "wiki_url": "https://en.wikipedia.org" + link["href"] if link and link.get("href", "").startswith("/wiki/") else None,
+            "wiki_url": ("https://en.wikipedia.org" + link["href"] if link["href"].startswith("/wiki/") else link["href"])
+                        if link and "/wiki/" in link.get("href", "") else None,
             "type": text["type"],
             "direction": text["direction"],
             "location": text["location"],
@@ -179,8 +180,13 @@ def collect_weather():
         return
     races = (pd.read_csv(RAW / "jolpica_results.csv")
              [["season", "round", "date", "time_utc", "lat", "lon"]].drop_duplicates(["season", "round"]))
-    rows = []
+    # partial results are saved after every race, so an interrupted run can continue
+    part = RAW / "weather_partial.csv"
+    rows = pd.read_csv(part).to_dict("records") if part.exists() and not FORCE else []
+    done = {(int(x["season"]), int(x["round"])) for x in rows}
     for n, r in enumerate(races.itertuples(), 1):
+        if (r.season, r.round) in done:
+            continue
         has_time = isinstance(r.time_utc, str) and r.time_utc[:2].isdigit()
         start = int(r.time_utc[:2]) if has_time else 13      # no start time -> assume 13:00 UTC
         # Night races in the Americas (e.g. Las Vegas, 22:00 local) start on the NEXT day in UTC:
@@ -201,9 +207,11 @@ def collect_weather():
             "rain_day_mm": js["daily"]["precipitation_sum"][0],
             "temp_c": round(window["temperature_2m"].mean(), 1),
         })
+        pd.DataFrame(rows).to_csv(part, index=False)
         if n % 50 == 0:
-            print(f"  {n}/{len(races)} races")
-    pd.DataFrame(rows).to_csv(out, index=False)
+            print(f"  {n}/{len(races)} races", flush=True)
+    pd.DataFrame(rows).sort_values(["season", "round"]).to_csv(out, index=False)
+    part.unlink(missing_ok=True)
     print(f"  saved {out.name}: {len(rows)} races")
 
 

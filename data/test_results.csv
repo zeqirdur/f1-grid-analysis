@@ -1,0 +1,18 @@
+test,p,p (Holm),significant (α=0.05)
+Spearman grid~finish 2000-2013,0,0,True
+Spearman grid~finish 2014-2021,0,0,True
+Spearman grid~finish 2022-2025,3.5e-296,3.5e-295,True
+Spearman grid~finish all,0,0,True
+Chi2 podium x grid group,0,0,True
+Chi2 podium x grid group 2000-2013,0,0,True
+Chi2 podium x grid group 2014-2021,1.6e-301,1.7e-300,True
+Chi2 podium x grid group 2022-2025,1.7e-171,1.3e-170,True
+ANOVA gained x circuit type,0.0018,0.012,True
+Kruskal gained x circuit type,0.0052,0.031,True
+Spearman grid~finish dry,0,0,True
+Spearman grid~finish wet,3.5e-183,3.2e-182,True
+Fisher z dry vs wet,0.02,0.1,False
+Fisher z street vs permanent,0.16,0.63,False
+Fisher z 2000-2013 vs 2014-2021,0.36,0.73,False
+Fisher z 2014-2021 vs 2022-2025,0.24,0.73,False
+Fisher z 2000-2013 vs 2022-2025,0.64,0.73,False

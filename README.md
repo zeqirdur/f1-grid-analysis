@@ -41,13 +41,23 @@ f1-grid-analysis/
 ## Status
 
 - [x] Concept presentation (1 Dec 2026)
-- [x] Data collection script
-- [ ] Data preparation, integration & SQLite
-- [ ] EDA & map
-- [ ] Statistical tests
-- [ ] k-means
-- [ ] Logistic regression & evaluation
+- [x] Data collection (503 races, 10,550 driver-race rows, 38 circuits, 2000–2025)
+- [x] Data preparation, integration & SQLite (`01_preparation.ipynb`)
+- [x] EDA & map (`02_eda.ipynb`, interactive map: `presentation/circuit_map.html`)
+- [x] Statistical tests with Holm correction (`03_tests.ipynb`)
+- [x] k-means clustering of circuits (`04_kmeans.ipynb`)
+- [x] Logistic regression & evaluation on season 2025 (`05_model.ipynb`)
 - [ ] Final video presentation
+
+## Main results
+
+| Sub-question | Result |
+|---|---|
+| S1 – grid effect | Strong: Spearman ρ ≈ 0.76; podium rate front row 72 %, P7+ 2 %; 51.5 % of races won from pole. Each grid place back: −25 % podium odds. |
+| S2 – street circuits | **Not** more decisive than permanent tracks (no significant difference); clusters do not follow the street/permanent label. |
+| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.92, p = 0.03). |
+| S3 – rain | Slightly weaker link in wet races, but not significant after Holm correction. |
+| Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, ROC-AUC 0.935 (grid only: 0.930). |
 
 ## AI usage
 
