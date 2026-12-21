@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC,AIC (train)
+1 Grid only,0.916,0.833,0.556,0.667,0.93,0.736,4971.622
+2 Grid + car strength,0.914,0.772,0.611,0.682,0.934,0.75,4590.251
+3 Pre-race (no weather),0.918,0.762,0.667,0.711,0.933,0.765,4595.145
+4 Full model (with weather),0.92,0.774,0.667,0.716,0.934,0.766,4595.275

@@ -28,7 +28,7 @@ f1-grid-analysis/
 
 ## How to run
 
-1. Install Python 3.10+ and the packages:
+1. Install Python 3.11+ (tested with 3.13) and the packages (`requirements-lock.txt` has the exact versions we used):
    ```
    pip install -r requirements.txt
    ```
@@ -41,7 +41,7 @@ f1-grid-analysis/
 ## Status
 
 - [x] Concept presentation (1 Dec 2026)
-- [x] Data collection (503 races, 10,550 driver-race rows, 38 circuits, 2000–2025; analysis: 502 races after excluding the 2005 US GP)
+- [x] Data collection (503 races, 10,550 driver-race rows, 38 circuits, 2000–2025; analysis: 502 races and 10,510 rows after excluding the 2005 US GP and 20 non-starters)
 - [x] Data preparation, integration & SQLite (`01_preparation.ipynb`)
 - [x] EDA & map (`02_eda.ipynb`, interactive map: `presentation/circuit_map.html`)
 - [x] Statistical tests with Holm correction (`03_tests.ipynb`)
@@ -56,9 +56,9 @@ f1-grid-analysis/
 |---|---|
 | S1 – grid effect | Strong: Spearman ρ ≈ 0.77; podium rate front row 72 %, P7+ 2 %; 51.6 % of races won from pole. Each grid place back: −26 % podium odds. |
 | S2 – street circuits | **Not** more decisive than permanent tracks (no significant difference); clusters do not follow the street/permanent label. |
-| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.926, p = 0.04). |
-| S3 – rain | Weaker link in wet races (ρ 0.73 vs. 0.77), significant after Holm correction (p = 0.012); model: grid × wet OR 1.06, p = 0.04. |
-| Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, ROC-AUC 0.935 (grid only: 0.930). |
+| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.925, p = 0.04). |
+| S3 – rain | Weaker link in wet races (ρ 0.73 vs. 0.77), significant after Holm correction (p = 0.012); model: grid × wet OR 1.065, p = 0.04. Robust for thresholds 0.2–1.0 mm and without the 85 races with assumed start time. |
+| Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, F1 0.72, ROC-AUC 0.934, PR-AUC 0.77 (grid only: ROC-AUC 0.930). Pre-race model without weather: ROC-AUC 0.933 (no leakage effect). Rolling validation 2023–2025: ROC-AUC 0.92–0.93. |
 
 ## AI usage
 

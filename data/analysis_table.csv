@@ -3477,7 +3477,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2009,10,Hungarian Grand Prix,Sebastian Vettel,Red Bull,2,17,0,0,,2.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,23.6,0,2000-2013
 2009,10,Hungarian Grand Prix,Fernando Alonso,Renault,1,18,0,0,,7.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,23.6,0,2000-2013
 2009,10,Hungarian Grand Prix,Adrian Sutil,Force India,17,19,0,0,,10.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,23.6,0,2000-2013
-2009,10,Hungarian Grand Prix,Felipe Massa,Ferrari,20,20,0,0,,4.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,23.6,0,2000-2013
 2009,11,European Grand Prix,Rubens Barrichello,Brawn,3,1,1,1,2.0,1.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,32.8,0,2000-2013
 2009,11,European Grand Prix,Lewis Hamilton,McLaren,1,2,1,1,-1.0,5.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,32.8,0,2000-2013
 2009,11,European Grand Prix,Kimi Räikkönen,Ferrari,6,3,1,1,3.0,3.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,32.8,0,2000-2013
@@ -4717,7 +4716,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2012,8,European Grand Prix,Sebastian Vettel,Red Bull,1,21,0,0,,1.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,30.0,0,2000-2013
 2012,8,European Grand Prix,Kamui Kobayashi,Sauber,7,22,0,0,,6.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,30.0,0,2000-2013
 2012,8,European Grand Prix,Jean-Éric Vergne,Toro Rosso,18,23,0,0,,9.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,30.0,0,2000-2013
-2012,8,European Grand Prix,Timo Glock,Marussia,24,24,0,0,,10.0,valencia,Valencia Street Circuit,Spain,39.4589,-0.331667,Street,1,5.419,25.0,0.0,30.0,0,2000-2013
 2012,9,British Grand Prix,Mark Webber,Red Bull,2,1,1,1,1.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.5,17.0,1,2000-2013
 2012,9,British Grand Prix,Fernando Alonso,Ferrari,1,2,1,1,-1.0,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.5,17.0,1,2000-2013
 2012,9,British Grand Prix,Sebastian Vettel,Red Bull,4,3,1,1,1.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.5,17.0,1,2000-2013
@@ -5467,7 +5465,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2014,2,Malaysian Grand Prix,Jean-Éric Vergne,Toro Rosso,9,19,0,0,,6.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.9,29.6,1,2014-2021
 2014,2,Malaysian Grand Prix,Jules Bianchi,Marussia,19,20,0,0,,7.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.9,29.6,1,2014-2021
 2014,2,Malaysian Grand Prix,Pastor Maldonado,Lotus F1,16,21,0,0,,7.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.9,29.6,1,2014-2021
-2014,2,Malaysian Grand Prix,Sergio Pérez,Force India,14,22,0,0,,5.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.9,29.6,1,2014-2021
 2014,3,Bahrain Grand Prix,Lewis Hamilton,Mercedes,2,1,1,1,1.0,1.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,22.8,0,2014-2021
 2014,3,Bahrain Grand Prix,Nico Rosberg,Mercedes,1,2,1,1,-1.0,1.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,22.8,0,2014-2021
 2014,3,Bahrain Grand Prix,Sergio Pérez,Force India,4,3,1,1,1.0,5.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,22.8,0,2014-2021
@@ -5555,7 +5552,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2014,6,Monaco Grand Prix,Daniil Kvyat,Toro Rosso,9,19,0,0,,7.0,monaco,Circuit de Monaco,Monaco,43.7347,7.42056,Street,1,3.337,19.0,0.0,19.2,0,2014-2021
 2014,6,Monaco Grand Prix,Sebastian Vettel,Red Bull,4,20,0,0,,2.0,monaco,Circuit de Monaco,Monaco,43.7347,7.42056,Street,1,3.337,19.0,0.0,19.2,0,2014-2021
 2014,6,Monaco Grand Prix,Sergio Pérez,Force India,10,21,0,0,,4.0,monaco,Circuit de Monaco,Monaco,43.7347,7.42056,Street,1,3.337,19.0,0.0,19.2,0,2014-2021
-2014,6,Monaco Grand Prix,Pastor Maldonado,Lotus F1,15,22,0,0,,8.0,monaco,Circuit de Monaco,Monaco,43.7347,7.42056,Street,1,3.337,19.0,0.0,19.2,0,2014-2021
 2014,7,Canadian Grand Prix,Daniel Ricciardo,Red Bull,6,1,1,1,5.0,2.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,27.0,0,2014-2021
 2014,7,Canadian Grand Prix,Nico Rosberg,Mercedes,1,2,1,1,-1.0,1.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,27.0,0,2014-2021
 2014,7,Canadian Grand Prix,Sebastian Vettel,Red Bull,3,3,1,1,0.0,2.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,27.0,0,2014-2021
@@ -5846,9 +5842,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2015,1,Australian Grand Prix,Max Verstappen,Toro Rosso,11,13,0,0,,7.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
 2015,1,Australian Grand Prix,Romain Grosjean,Lotus F1,8,14,0,0,,8.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
 2015,1,Australian Grand Prix,Pastor Maldonado,Lotus F1,9,15,0,0,,8.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
-2015,1,Australian Grand Prix,Daniil Kvyat,Red Bull,12,16,0,0,,2.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
-2015,1,Australian Grand Prix,Kevin Magnussen,McLaren,17,17,0,0,,5.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
-2015,1,Australian Grand Prix,Valtteri Bottas,Williams,18,18,0,0,,3.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,18.6,0,2014-2021
 2015,2,Malaysian Grand Prix,Sebastian Vettel,Ferrari,2,1,1,1,1.0,2.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,30.5,0,2014-2021
 2015,2,Malaysian Grand Prix,Lewis Hamilton,Mercedes,1,2,1,1,-1.0,1.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,30.5,0,2014-2021
 2015,2,Malaysian Grand Prix,Nico Rosberg,Mercedes,3,3,1,1,0.0,1.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,30.5,0,2014-2021
@@ -6538,7 +6531,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2016,15,Singapore Grand Prix,Jenson Button,McLaren,12,19,0,0,,6.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.9,0,2014-2021
 2016,15,Singapore Grand Prix,Valtteri Bottas,Williams,10,20,0,0,,4.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.9,0,2014-2021
 2016,15,Singapore Grand Prix,Nico Hülkenberg,Force India,8,21,0,0,,5.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.9,0,2014-2021
-2016,15,Singapore Grand Prix,Romain Grosjean,Haas F1 Team,20,22,0,0,,8.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.9,0,2014-2021
 2016,16,Malaysian Grand Prix,Daniel Ricciardo,Red Bull,4,1,1,1,3.0,2.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,31.2,0,2014-2021
 2016,16,Malaysian Grand Prix,Max Verstappen,Red Bull,3,2,1,1,1.0,2.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,31.2,0,2014-2021
 2016,16,Malaysian Grand Prix,Nico Rosberg,Mercedes,2,3,1,1,-1.0,1.0,sepang,Sepang International Circuit,Malaysia,2.76083,101.738,Permanent,0,5.543,15.0,0.0,31.2,0,2014-2021
@@ -6648,7 +6640,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2016,20,Brazilian Grand Prix,Jolyon Palmer,Renault,16,19,0,0,,9.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,18.1,1,2014-2021
 2016,20,Brazilian Grand Prix,Kimi Räikkönen,Ferrari,3,20,0,0,,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,18.1,1,2014-2021
 2016,20,Brazilian Grand Prix,Marcus Ericsson,Sauber,20,21,0,0,,11.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,18.1,1,2014-2021
-2016,20,Brazilian Grand Prix,Romain Grosjean,Haas F1 Team,7,22,0,0,,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,18.1,1,2014-2021
 2016,21,Abu Dhabi Grand Prix,Lewis Hamilton,Mercedes,1,1,1,1,0.0,1.0,yas_marina,Yas Marina Circuit,UAE,24.4672,54.6031,Permanent,0,5.281,16.0,0.0,27.8,0,2014-2021
 2016,21,Abu Dhabi Grand Prix,Nico Rosberg,Mercedes,2,2,1,1,0.0,1.0,yas_marina,Yas Marina Circuit,UAE,24.4672,54.6031,Permanent,0,5.281,16.0,0.0,27.8,0,2014-2021
 2016,21,Abu Dhabi Grand Prix,Sebastian Vettel,Ferrari,5,3,1,1,2.0,3.0,yas_marina,Yas Marina Circuit,UAE,24.4672,54.6031,Permanent,0,5.281,16.0,0.0,27.8,0,2014-2021
@@ -8730,7 +8721,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2022,2,Saudi Arabian Grand Prix,Daniel Ricciardo,McLaren,14,17,0,0,,7.0,jeddah,Jeddah Corniche Circuit,Saudi Arabia,21.6319,39.1044,Street,1,6.174,27.0,0.0,25.4,0,2022-2025
 2022,2,Saudi Arabian Grand Prix,Nicholas Latifi,Williams,18,18,0,0,,7.0,jeddah,Jeddah Corniche Circuit,Saudi Arabia,21.6319,39.1044,Street,1,6.174,27.0,0.0,25.4,0,2022-2025
 2022,2,Saudi Arabian Grand Prix,Yuki Tsunoda,AlphaTauri,19,19,0,0,,6.0,jeddah,Jeddah Corniche Circuit,Saudi Arabia,21.6319,39.1044,Street,1,6.174,27.0,0.0,25.4,0,2022-2025
-2022,2,Saudi Arabian Grand Prix,Mick Schumacher,Haas F1 Team,20,20,0,0,,3.0,jeddah,Jeddah Corniche Circuit,Saudi Arabia,21.6319,39.1044,Street,1,6.174,27.0,0.0,25.4,0,2022-2025
 2022,3,Australian Grand Prix,Charles Leclerc,Ferrari,1,1,1,1,0.0,1.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,26.4,0,2022-2025
 2022,3,Australian Grand Prix,Sergio Pérez,Red Bull,3,2,1,1,1.0,3.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,26.4,0,2022-2025
 2022,3,Australian Grand Prix,George Russell,Mercedes,6,3,1,1,3.0,2.0,albert_park,Albert Park Circuit,Australia,-37.8497,144.968,Street,1,5.278,16.0,0.0,26.4,0,2022-2025
@@ -9410,7 +9400,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2023,14,Italian Grand Prix,Nico Hülkenberg,Haas F1 Team,13,17,0,1,-4.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,27.9,0,2022-2025
 2023,14,Italian Grand Prix,Kevin Magnussen,Haas F1 Team,19,18,0,1,1.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,27.9,0,2022-2025
 2023,14,Italian Grand Prix,Esteban Ocon,Alpine F1 Team,18,19,0,0,,6.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,27.9,0,2022-2025
-2023,14,Italian Grand Prix,Yuki Tsunoda,AlphaTauri,11,20,0,0,,10.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,27.9,0,2022-2025
 2023,15,Singapore Grand Prix,Carlos Sainz,Ferrari,1,1,1,1,0.0,4.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
 2023,15,Singapore Grand Prix,Lando Norris,McLaren,4,2,1,1,2.0,5.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
 2023,15,Singapore Grand Prix,Lewis Hamilton,Mercedes,5,3,1,1,2.0,2.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
@@ -9430,7 +9419,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2023,15,Singapore Grand Prix,Valtteri Bottas,Alfa Romeo,16,17,0,0,,8.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
 2023,15,Singapore Grand Prix,Esteban Ocon,Alpine F1 Team,8,18,0,0,,6.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
 2023,15,Singapore Grand Prix,Yuki Tsunoda,AlphaTauri,15,19,0,0,,10.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
-2023,15,Singapore Grand Prix,Lance Stroll,Aston Martin,20,20,0,0,,3.0,marina_bay,Marina Bay Street Circuit,Singapore,1.2914,103.864,Street,1,4.94,19.0,0.1,27.8,0,2022-2025
 2023,16,Japanese Grand Prix,Max Verstappen,Red Bull,1,1,1,1,0.0,1.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,26.2,0,2022-2025
 2023,16,Japanese Grand Prix,Lando Norris,McLaren,3,2,1,1,1.0,5.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,26.2,0,2022-2025
 2023,16,Japanese Grand Prix,Oscar Piastri,McLaren,2,3,1,1,-1.0,5.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,26.2,0,2022-2025
@@ -9470,7 +9458,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2023,17,Qatar Grand Prix,Liam Lawson,AlphaTauri,17,17,0,1,0.0,10.0,losail,Lusail International Circuit,Qatar,25.49,51.4542,Permanent,0,5.419,16.0,0.0,32.1,0,2022-2025
 2023,17,Qatar Grand Prix,Logan Sargeant,Williams,15,18,0,0,,7.0,losail,Lusail International Circuit,Qatar,25.49,51.4542,Permanent,0,5.419,16.0,0.0,32.1,0,2022-2025
 2023,17,Qatar Grand Prix,Lewis Hamilton,Mercedes,3,19,0,0,,2.0,losail,Lusail International Circuit,Qatar,25.49,51.4542,Permanent,0,5.419,16.0,0.0,32.1,0,2022-2025
-2023,17,Qatar Grand Prix,Carlos Sainz,Ferrari,12,20,0,0,,3.0,losail,Lusail International Circuit,Qatar,25.49,51.4542,Permanent,0,5.419,16.0,0.0,32.1,0,2022-2025
 2023,18,United States Grand Prix,Max Verstappen,Red Bull,6,1,1,1,5.0,1.0,americas,Circuit of the Americas,USA,30.1328,-97.6411,Permanent,0,5.513,20.0,0.0,30.4,0,2022-2025
 2023,18,United States Grand Prix,Lando Norris,McLaren,2,2,1,1,0.0,5.0,americas,Circuit of the Americas,USA,30.1328,-97.6411,Permanent,0,5.513,20.0,0.0,30.4,0,2022-2025
 2023,18,United States Grand Prix,Carlos Sainz,Ferrari,4,3,1,1,1.0,3.0,americas,Circuit of the Americas,USA,30.1328,-97.6411,Permanent,0,5.513,20.0,0.0,30.4,0,2022-2025
@@ -9530,7 +9517,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2023,20,São Paulo Grand Prix,Guanyu Zhou,Alfa Romeo,20,17,0,0,,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,0.1,20.2,0,2022-2025
 2023,20,São Paulo Grand Prix,Kevin Magnussen,Haas F1 Team,12,18,0,0,,10.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,0.1,20.2,0,2022-2025
 2023,20,São Paulo Grand Prix,Alexander Albon,Williams,13,19,0,0,,7.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,0.1,20.2,0,2022-2025
-2023,20,São Paulo Grand Prix,Charles Leclerc,Ferrari,2,20,0,0,,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,0.1,20.2,0,2022-2025
 2023,21,Las Vegas Grand Prix,Max Verstappen,Red Bull,2,1,1,1,1.0,1.0,vegas,Las Vegas Strip Circuit,USA,36.1147,-115.173,Street,1,6.201,17.0,0.0,11.8,0,2022-2025
 2023,21,Las Vegas Grand Prix,Charles Leclerc,Ferrari,1,2,1,1,-1.0,3.0,vegas,Las Vegas Strip Circuit,USA,36.1147,-115.173,Street,1,6.201,17.0,0.0,11.8,0,2022-2025
 2023,21,Las Vegas Grand Prix,Sergio Pérez,Red Bull,11,3,1,1,8.0,1.0,vegas,Las Vegas Strip Circuit,USA,36.1147,-115.173,Street,1,6.201,17.0,0.0,11.8,0,2022-2025
@@ -9809,7 +9795,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2024,12,British Grand Prix,Sergio Pérez,Red Bull,20,17,0,1,3.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.6,15.0,1,2022-2025
 2024,12,British Grand Prix,Guanyu Zhou,Sauber,14,18,0,1,-4.0,10.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.6,15.0,1,2022-2025
 2024,12,British Grand Prix,George Russell,Mercedes,1,19,0,0,,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.6,15.0,1,2022-2025
-2024,12,British Grand Prix,Pierre Gasly,Alpine F1 Team,19,20,0,0,,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.6,15.0,1,2022-2025
 2024,13,Hungarian Grand Prix,Oscar Piastri,McLaren,2,1,1,1,1.0,3.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,27.0,0,2022-2025
 2024,13,Hungarian Grand Prix,Lando Norris,McLaren,1,2,1,1,-1.0,3.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,27.0,0,2022-2025
 2024,13,Hungarian Grand Prix,Lewis Hamilton,Mercedes,5,3,1,1,2.0,4.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,27.0,0,2022-2025
@@ -9987,8 +9972,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2024,21,São Paulo Grand Prix,Guanyu Zhou,Sauber,19,15,0,1,4.0,10.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
 2024,21,São Paulo Grand Prix,Carlos Sainz,Ferrari,20,16,0,0,,2.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
 2024,21,São Paulo Grand Prix,Franco Colapinto,Williams,16,17,0,0,,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
-2024,21,São Paulo Grand Prix,Alexander Albon,Williams,7,18,0,0,,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
-2024,21,São Paulo Grand Prix,Lance Stroll,Aston Martin,10,19,0,0,,5.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
 2024,21,São Paulo Grand Prix,Nico Hülkenberg,Haas F1 Team,18,20,0,0,,6.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,4.5,20.6,1,2022-2025
 2024,22,Las Vegas Grand Prix,George Russell,Mercedes,1,1,1,1,0.0,4.0,vegas,Las Vegas Strip Circuit,USA,36.1147,-115.173,Street,1,6.201,17.0,0.0,15.8,0,2022-2025
 2024,22,Las Vegas Grand Prix,Lewis Hamilton,Mercedes,10,2,1,1,8.0,4.0,vegas,Las Vegas Strip Circuit,USA,36.1147,-115.173,Street,1,6.201,17.0,0.0,15.8,0,2022-2025
@@ -10268,7 +10251,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2025,11,Austrian Grand Prix,Alexander Albon,Williams,12,17,0,0,,5.0,red_bull_ring,Red Bull Ring,Austria,47.2197,14.7647,Permanent,0,4.318,10.0,0.0,31.8,0,2022-2025
 2025,11,Austrian Grand Prix,Max Verstappen,Red Bull,7,18,0,0,,4.0,red_bull_ring,Red Bull Ring,Austria,47.2197,14.7647,Permanent,0,4.318,10.0,0.0,31.8,0,2022-2025
 2025,11,Austrian Grand Prix,Andrea Kimi Antonelli,Mercedes,9,19,0,0,,2.0,red_bull_ring,Red Bull Ring,Austria,47.2197,14.7647,Permanent,0,4.318,10.0,0.0,31.8,0,2022-2025
-2025,11,Austrian Grand Prix,Carlos Sainz,Williams,19,20,0,0,,5.0,red_bull_ring,Red Bull Ring,Austria,47.2197,14.7647,Permanent,0,4.318,10.0,0.0,31.8,0,2022-2025
 2025,12,British Grand Prix,Lando Norris,McLaren,3,1,1,1,2.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
 2025,12,British Grand Prix,Oscar Piastri,McLaren,2,2,1,1,0.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
 2025,12,British Grand Prix,Nico Hülkenberg,Sauber,19,3,1,1,16.0,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
@@ -10288,7 +10270,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2025,12,British Grand Prix,Isack Hadjar,RB F1 Team,12,17,0,0,,6.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
 2025,12,British Grand Prix,Gabriel Bortoleto,Sauber,16,18,0,0,,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
 2025,12,British Grand Prix,Liam Lawson,RB F1 Team,15,19,0,0,,6.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
-2025,12,British Grand Prix,Franco Colapinto,Alpine F1 Team,20,20,0,0,,10.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,2.6,19.2,1,2022-2025
 2025,13,Belgian Grand Prix,Oscar Piastri,McLaren,2,1,1,1,1.0,1.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.2,18.2,0,2022-2025
 2025,13,Belgian Grand Prix,Lando Norris,McLaren,1,2,1,1,-1.0,1.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.2,18.2,0,2022-2025
 2025,13,Belgian Grand Prix,Charles Leclerc,Ferrari,3,3,1,1,0.0,2.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.2,18.2,0,2022-2025
@@ -10368,7 +10349,6 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2025,16,Italian Grand Prix,Franco Colapinto,Alpine F1 Team,17,17,0,1,0.0,10.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,25.2,0,2022-2025
 2025,16,Italian Grand Prix,Lance Stroll,Aston Martin,16,18,0,1,-2.0,6.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,25.2,0,2022-2025
 2025,16,Italian Grand Prix,Fernando Alonso,Aston Martin,8,19,0,0,,6.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,25.2,0,2022-2025
-2025,16,Italian Grand Prix,Nico Hülkenberg,Sauber,12,20,0,0,,8.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.0,25.2,0,2022-2025
 2025,17,Azerbaijan Grand Prix,Max Verstappen,Red Bull,1,1,1,1,0.0,4.0,baku,Baku City Circuit,Azerbaijan,40.3725,49.8533,Street,1,6.003,20.0,0.0,19.2,0,2022-2025
 2025,17,Azerbaijan Grand Prix,George Russell,Mercedes,5,2,1,1,3.0,3.0,baku,Baku City Circuit,Azerbaijan,40.3725,49.8533,Street,1,6.003,20.0,0.0,19.2,0,2022-2025
 2025,17,Azerbaijan Grand Prix,Carlos Sainz,Williams,2,3,1,1,-1.0,5.0,baku,Baku City Circuit,Azerbaijan,40.3725,49.8533,Street,1,6.003,20.0,0.0,19.2,0,2022-2025

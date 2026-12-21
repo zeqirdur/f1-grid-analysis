@@ -5,8 +5,8 @@ Spearman grid~finish 2022-2025,3.5e-296,3.5e-295,True
 Spearman grid~finish all,0,0,True
 Chi2 podium x grid group,0,0,True
 Chi2 podium x grid group 2000-2013,0,0,True
-Chi2 podium x grid group 2014-2021,1.6e-301,1.7e-300,True
-Chi2 podium x grid group 2022-2025,1.7e-171,1.3e-170,True
+Chi2 podium x grid group 2014-2021,9.7e-301,1.1e-299,True
+Chi2 podium x grid group 2022-2025,2.9e-171,2.3e-170,True
 ANOVA gained x circuit type,0.0013,0.0093,True
 Kruskal gained x circuit type,0.0044,0.022,True
 Spearman grid~finish dry,0,0,True
