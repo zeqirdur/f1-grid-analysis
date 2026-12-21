@@ -47,7 +47,7 @@ f1-grid-analysis/
 - [x] Statistical tests with Holm correction (`03_tests.ipynb`)
 - [x] k-means clustering of circuits (`04_kmeans.ipynb`)
 - [x] Logistic regression & evaluation on season 2025 (`05_model.ipynb`)
-- [ ] PostgreSQL database with joins, aggregations and window functions (`06_postgresql.ipynb` – run locally with your own PostgreSQL)
+- [x] PostgreSQL database with keys, joins, aggregations and a window function (`06_postgresql.ipynb`)
 - [ ] Final video presentation
 
 ## Main results
