@@ -41,7 +41,7 @@ f1-grid-analysis/
 ## Status
 
 - [x] Concept presentation (1 Dec 2026)
-- [x] Data collection (503 races, 10,550 driver-race rows, 38 circuits, 2000–2025)
+- [x] Data collection (503 races, 10,550 driver-race rows, 38 circuits, 2000–2025; analysis: 502 races after excluding the 2005 US GP)
 - [x] Data preparation, integration & SQLite (`01_preparation.ipynb`)
 - [x] EDA & map (`02_eda.ipynb`, interactive map: `presentation/circuit_map.html`)
 - [x] Statistical tests with Holm correction (`03_tests.ipynb`)
@@ -53,9 +53,9 @@ f1-grid-analysis/
 
 | Sub-question | Result |
 |---|---|
-| S1 – grid effect | Strong: Spearman ρ ≈ 0.76; podium rate front row 72 %, P7+ 2 %; 51.5 % of races won from pole. Each grid place back: −25 % podium odds. |
+| S1 – grid effect | Strong: Spearman ρ ≈ 0.77; podium rate front row 72 %, P7+ 2 %; 51.6 % of races won from pole. Each grid place back: −26 % podium odds. |
 | S2 – street circuits | **Not** more decisive than permanent tracks (no significant difference); clusters do not follow the street/permanent label. |
-| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.92, p = 0.03). |
+| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.925, p = 0.04). |
 | S3 – rain | Slightly weaker link in wet races, but not significant after Holm correction. |
 | Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, ROC-AUC 0.935 (grid only: 0.930). |
 

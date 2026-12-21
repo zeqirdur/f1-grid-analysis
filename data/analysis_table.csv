@@ -1940,69 +1940,49 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,8,Canadian Grand Prix,Giancarlo Fisichella,Renault,4,18,0,0,,1.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,25.6,0,2000-2013
 2005,8,Canadian Grand Prix,Narain Karthikeyan,Jordan,17,19,0,0,,8.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,25.6,0,2000-2013
 2005,8,Canadian Grand Prix,Juan Pablo Montoya,McLaren,5,20,0,0,,2.0,villeneuve,Circuit Gilles Villeneuve,Canada,45.5,-73.5228,Street,1,4.361,14.0,0.0,25.6,0,2000-2013
-2005,9,United States Grand Prix,Michael Schumacher,Ferrari,5,1,1,1,4.0,5.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Rubens Barrichello,Ferrari,7,2,1,1,5.0,5.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Tiago Monteiro,Jordan,17,3,1,1,14.0,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Narain Karthikeyan,Jordan,19,4,0,1,15.0,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Christijan Albers,Minardi,18,5,0,1,13.0,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Patrick Friesacher,Minardi,20,6,0,1,14.0,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Jarno Trulli,Toyota,1,7,0,0,,3.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Kimi Räikkönen,McLaren,2,8,0,0,,2.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Jenson Button,BAR,3,9,0,0,,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Giancarlo Fisichella,Renault,4,10,0,0,,1.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Fernando Alonso,Renault,6,11,0,0,,1.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Takuma Sato,BAR,8,12,0,0,,8.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Mark Webber,Williams,9,13,0,0,,3.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Felipe Massa,Sauber,10,14,0,0,,7.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Juan Pablo Montoya,McLaren,11,15,0,0,,2.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Jacques Villeneuve,Sauber,12,16,0,0,,7.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Ricardo Zonta,Toyota,13,17,0,0,,3.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Christian Klien,Red Bull,14,18,0,0,,6.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,Nick Heidfeld,Williams,15,19,0,0,,3.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
-2005,9,United States Grand Prix,David Coulthard,Red Bull,16,20,0,0,,6.0,indianapolis,Indianapolis Motor Speedway,USA,39.795,-86.2347,Permanent,0,4.192,13.0,0.0,20.2,0,2000-2013
 2005,10,French Grand Prix,Fernando Alonso,Renault,1,1,1,1,0.0,1.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Kimi Räikkönen,McLaren,13,2,1,1,11.0,2.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Michael Schumacher,Ferrari,3,3,1,1,0.0,2.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Jenson Button,BAR,7,4,0,1,3.0,10.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Jarno Trulli,Toyota,2,5,0,1,-3.0,4.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Michael Schumacher,Ferrari,3,3,1,1,0.0,5.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Jenson Button,BAR,7,4,0,1,3.0,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Jarno Trulli,Toyota,2,5,0,1,-3.0,3.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Giancarlo Fisichella,Renault,6,6,0,1,0.0,1.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Ralf Schumacher,Toyota,11,7,0,1,4.0,4.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Ralf Schumacher,Toyota,11,7,0,1,4.0,3.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Jacques Villeneuve,Sauber,10,8,0,1,2.0,7.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Rubens Barrichello,Ferrari,5,9,0,1,-4.0,2.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Rubens Barrichello,Ferrari,5,9,0,1,-4.0,5.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,David Coulthard,Red Bull,15,10,0,1,5.0,6.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Takuma Sato,BAR,4,11,0,1,-7.0,10.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Mark Webber,Williams,12,12,0,1,0.0,4.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Takuma Sato,BAR,4,11,0,1,-7.0,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Mark Webber,Williams,12,12,0,1,0.0,3.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Tiago Monteiro,Jordan,19,13,0,1,6.0,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Nick Heidfeld,Williams,14,14,0,1,0.0,4.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Nick Heidfeld,Williams,14,14,0,1,0.0,3.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Narain Karthikeyan,Jordan,17,15,0,1,2.0,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Juan Pablo Montoya,McLaren,8,16,0,0,,2.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Christijan Albers,Minardi,20,17,0,0,,9.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
-2005,10,French Grand Prix,Patrick Friesacher,Minardi,18,18,0,0,,9.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Christijan Albers,Minardi,20,17,0,0,,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
+2005,10,French Grand Prix,Patrick Friesacher,Minardi,18,18,0,0,,8.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Felipe Massa,Sauber,9,19,0,0,,7.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,10,French Grand Prix,Christian Klien,Red Bull,16,20,0,0,,6.0,magny_cours,Circuit de Nevers Magny-Cours,France,46.8642,3.16361,Permanent,0,4.411,16.0,0.0,28.6,0,2000-2013
 2005,11,British Grand Prix,Juan Pablo Montoya,McLaren,3,1,1,1,2.0,2.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Fernando Alonso,Renault,1,2,1,1,-1.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Kimi Räikkönen,McLaren,12,3,1,1,9.0,2.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Giancarlo Fisichella,Renault,6,4,0,1,2.0,1.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Jenson Button,BAR,2,5,0,1,-3.0,10.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Michael Schumacher,Ferrari,9,6,0,1,3.0,3.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Rubens Barrichello,Ferrari,5,7,0,1,-2.0,3.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Ralf Schumacher,Toyota,8,8,0,1,0.0,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Jarno Trulli,Toyota,4,9,0,1,-5.0,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Jenson Button,BAR,2,5,0,1,-3.0,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Michael Schumacher,Ferrari,9,6,0,1,3.0,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Rubens Barrichello,Ferrari,5,7,0,1,-2.0,4.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Ralf Schumacher,Toyota,8,8,0,1,0.0,3.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Jarno Trulli,Toyota,4,9,0,1,-5.0,3.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Felipe Massa,Sauber,16,10,0,1,6.0,7.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Mark Webber,Williams,11,11,0,1,0.0,5.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Nick Heidfeld,Williams,14,12,0,1,2.0,5.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,David Coulthard,Red Bull,13,13,0,1,0.0,6.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Jacques Villeneuve,Sauber,10,14,0,1,-4.0,7.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Christian Klien,Red Bull,15,15,0,1,0.0,6.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Takuma Sato,BAR,7,16,0,1,-9.0,10.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Tiago Monteiro,Jordan,20,17,0,1,3.0,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Takuma Sato,BAR,7,16,0,1,-9.0,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Tiago Monteiro,Jordan,20,17,0,1,3.0,9.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Christijan Albers,Minardi,18,18,0,1,0.0,9.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,11,British Grand Prix,Patrick Friesacher,Minardi,19,19,0,1,0.0,9.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
-2005,11,British Grand Prix,Narain Karthikeyan,Jordan,17,20,0,0,,8.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
+2005,11,British Grand Prix,Narain Karthikeyan,Jordan,17,20,0,0,,9.0,silverstone,Silverstone Circuit,UK,52.0786,-1.01694,Permanent,0,5.891,18.0,0.0,24.9,0,2000-2013
 2005,12,German Grand Prix,Fernando Alonso,Renault,3,1,1,1,2.0,1.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Juan Pablo Montoya,McLaren,20,2,1,1,18.0,2.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Jenson Button,BAR,2,3,1,1,-1.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Jenson Button,BAR,2,3,1,1,-1.0,8.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Giancarlo Fisichella,Renault,4,4,0,1,0.0,1.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Michael Schumacher,Ferrari,5,5,0,1,0.0,3.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Ralf Schumacher,Toyota,12,6,0,1,6.0,4.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
@@ -2011,13 +1991,13 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,12,German Grand Prix,Christian Klien,Red Bull,10,9,0,1,1.0,6.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Rubens Barrichello,Ferrari,15,10,0,1,5.0,3.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Nick Heidfeld,Williams,7,11,0,1,-4.0,5.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Takuma Sato,BAR,8,12,0,1,-4.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Christijan Albers,Minardi,16,13,0,1,3.0,10.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Takuma Sato,BAR,8,12,0,1,-4.0,8.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Christijan Albers,Minardi,16,13,0,1,3.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Jarno Trulli,Toyota,9,14,0,1,-5.0,4.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Jacques Villeneuve,Sauber,14,15,0,1,-1.0,7.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Narain Karthikeyan,Jordan,19,16,0,1,3.0,8.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Tiago Monteiro,Jordan,18,17,0,1,1.0,8.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
-2005,12,German Grand Prix,Robert Doornbos,Minardi,17,18,0,1,-1.0,10.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Narain Karthikeyan,Jordan,19,16,0,1,3.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Tiago Monteiro,Jordan,18,17,0,1,1.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
+2005,12,German Grand Prix,Robert Doornbos,Minardi,17,18,0,1,-1.0,9.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Mark Webber,Williams,6,19,0,1,-13.0,5.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,12,German Grand Prix,Kimi Räikkönen,McLaren,1,20,0,0,,2.0,hockenheimring,Hockenheimring,Germany,49.3278,8.56583,Permanent,0,4.574,16.0,0.0,22.2,0,2000-2013
 2005,13,Hungarian Grand Prix,Kimi Räikkönen,McLaren,4,1,1,1,3.0,2.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
@@ -2034,10 +2014,10 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,13,Hungarian Grand Prix,Narain Karthikeyan,Jordan,18,12,0,1,6.0,9.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,Tiago Monteiro,Jordan,20,13,0,1,7.0,9.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,Felipe Massa,Sauber,14,14,0,1,0.0,8.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
-2005,13,Hungarian Grand Prix,Christijan Albers,Minardi,17,15,0,1,2.0,10.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
+2005,13,Hungarian Grand Prix,Christijan Albers,Minardi,17,15,0,1,2.0,9.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,Jacques Villeneuve,Sauber,15,16,0,0,,8.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,Juan Pablo Montoya,McLaren,2,17,0,0,,2.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
-2005,13,Hungarian Grand Prix,Robert Doornbos,Minardi,19,18,0,0,,10.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
+2005,13,Hungarian Grand Prix,Robert Doornbos,Minardi,19,18,0,0,,9.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,David Coulthard,Red Bull,13,19,0,0,,6.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,13,Hungarian Grand Prix,Christian Klien,Red Bull,11,20,0,0,,6.0,hungaroring,Hungaroring,Hungary,47.5789,19.2486,Permanent,0,4.381,14.0,0.0,33.3,0,2000-2013
 2005,14,Turkish Grand Prix,Kimi Räikkönen,McLaren,1,1,1,1,0.0,2.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
@@ -2045,17 +2025,17 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,14,Turkish Grand Prix,Juan Pablo Montoya,McLaren,4,3,1,1,1.0,2.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Giancarlo Fisichella,Renault,2,4,0,1,-2.0,1.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Jenson Button,BAR,13,5,0,1,8.0,7.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
-2005,14,Turkish Grand Prix,Jarno Trulli,Toyota,5,6,0,1,-1.0,4.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
+2005,14,Turkish Grand Prix,Jarno Trulli,Toyota,5,6,0,1,-1.0,3.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,David Coulthard,Red Bull,12,7,0,1,5.0,6.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Christian Klien,Red Bull,10,8,0,1,2.0,6.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Takuma Sato,BAR,20,9,0,1,11.0,7.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Rubens Barrichello,Ferrari,11,10,0,1,1.0,3.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Jacques Villeneuve,Sauber,16,11,0,1,5.0,8.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
-2005,14,Turkish Grand Prix,Ralf Schumacher,Toyota,9,12,0,1,-3.0,4.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
-2005,14,Turkish Grand Prix,Robert Doornbos,Minardi,17,13,0,1,4.0,10.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
+2005,14,Turkish Grand Prix,Ralf Schumacher,Toyota,9,12,0,1,-3.0,3.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
+2005,14,Turkish Grand Prix,Robert Doornbos,Minardi,17,13,0,1,4.0,9.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Narain Karthikeyan,Jordan,18,14,0,1,4.0,9.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Tiago Monteiro,Jordan,14,15,0,1,-1.0,9.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
-2005,14,Turkish Grand Prix,Christijan Albers,Minardi,15,16,0,0,,10.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
+2005,14,Turkish Grand Prix,Christijan Albers,Minardi,15,16,0,0,,9.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Michael Schumacher,Ferrari,19,17,0,0,,3.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Nick Heidfeld,Williams,6,18,0,0,,5.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
 2005,14,Turkish Grand Prix,Felipe Massa,Sauber,8,19,0,0,,8.0,istanbul,Istanbul Park,Turkey,40.9517,29.405,Permanent,0,5.338,14.0,0.0,24.9,0,2000-2013
@@ -2064,55 +2044,55 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,15,Italian Grand Prix,Fernando Alonso,Renault,2,2,1,1,0.0,1.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Giancarlo Fisichella,Renault,8,3,1,1,5.0,1.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Kimi Räikkönen,McLaren,11,4,0,1,7.0,2.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Jarno Trulli,Toyota,5,5,0,1,0.0,4.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Ralf Schumacher,Toyota,9,6,0,1,3.0,4.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Jarno Trulli,Toyota,5,5,0,1,0.0,3.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Ralf Schumacher,Toyota,9,6,0,1,3.0,3.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Antônio Pizzonia,Williams,16,7,0,1,9.0,5.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Jenson Button,BAR,3,8,0,1,-5.0,7.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Felipe Massa,Sauber,15,9,0,1,6.0,8.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Michael Schumacher,Ferrari,6,10,0,1,-4.0,3.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Michael Schumacher,Ferrari,6,10,0,1,-4.0,4.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Jacques Villeneuve,Sauber,12,11,0,1,1.0,8.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Rubens Barrichello,Ferrari,7,12,0,1,-5.0,3.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Rubens Barrichello,Ferrari,7,12,0,1,-5.0,4.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Christian Klien,Red Bull,13,13,0,1,0.0,6.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Mark Webber,Williams,14,14,0,1,0.0,5.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,David Coulthard,Red Bull,10,15,0,1,-5.0,6.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Takuma Sato,BAR,4,16,0,1,-12.0,7.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Tiago Monteiro,Jordan,17,17,0,1,0.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Robert Doornbos,Minardi,18,18,0,1,0.0,10.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
-2005,15,Italian Grand Prix,Christijan Albers,Minardi,20,19,0,1,1.0,10.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Robert Doornbos,Minardi,18,18,0,1,0.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
+2005,15,Italian Grand Prix,Christijan Albers,Minardi,20,19,0,1,1.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,15,Italian Grand Prix,Narain Karthikeyan,Jordan,19,20,0,1,-1.0,9.0,monza,Autodromo Nazionale di Monza,Italy,45.6156,9.28111,Permanent,0,5.793,11.0,0.7,23.0,1,2000-2013
 2005,16,Belgian Grand Prix,Kimi Räikkönen,McLaren,2,1,1,1,1.0,2.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Fernando Alonso,Renault,4,2,1,1,2.0,1.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Jenson Button,BAR,8,3,1,1,5.0,7.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Mark Webber,Williams,9,4,0,1,5.0,5.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Rubens Barrichello,Ferrari,12,5,0,1,7.0,3.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Rubens Barrichello,Ferrari,12,5,0,1,7.0,4.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Jacques Villeneuve,Sauber,14,6,0,1,8.0,8.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Ralf Schumacher,Toyota,5,7,0,1,-2.0,4.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Ralf Schumacher,Toyota,5,7,0,1,-2.0,3.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Tiago Monteiro,Jordan,19,8,0,1,11.0,9.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Christian Klien,Red Bull,16,9,0,1,7.0,6.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Felipe Massa,Sauber,7,10,0,1,-3.0,8.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Narain Karthikeyan,Jordan,20,11,0,1,9.0,9.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Christijan Albers,Minardi,18,12,0,1,6.0,10.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Robert Doornbos,Minardi,17,13,0,1,4.0,10.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Christijan Albers,Minardi,18,12,0,1,6.0,9.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Robert Doornbos,Minardi,17,13,0,1,4.0,9.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Juan Pablo Montoya,McLaren,1,14,0,0,,2.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Antônio Pizzonia,Williams,15,15,0,0,,5.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Jarno Trulli,Toyota,3,16,0,0,,4.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Jarno Trulli,Toyota,3,16,0,0,,3.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,David Coulthard,Red Bull,11,17,0,0,,6.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
-2005,16,Belgian Grand Prix,Michael Schumacher,Ferrari,6,18,0,0,,3.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
+2005,16,Belgian Grand Prix,Michael Schumacher,Ferrari,6,18,0,0,,4.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Takuma Sato,BAR,10,19,0,0,,7.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,16,Belgian Grand Prix,Giancarlo Fisichella,Renault,13,20,0,0,,1.0,spa,Circuit de Spa-Francorchamps,Belgium,50.4372,5.97139,Permanent,0,7.004,20.0,0.6,17.5,1,2000-2013
 2005,17,Brazilian Grand Prix,Juan Pablo Montoya,McLaren,2,1,1,1,1.0,2.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Kimi Räikkönen,McLaren,5,2,1,1,3.0,2.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Fernando Alonso,Renault,1,3,1,1,-2.0,1.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
-2005,17,Brazilian Grand Prix,Michael Schumacher,Ferrari,7,4,0,1,3.0,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
+2005,17,Brazilian Grand Prix,Michael Schumacher,Ferrari,7,4,0,1,3.0,4.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Giancarlo Fisichella,Renault,3,5,0,1,-2.0,1.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
-2005,17,Brazilian Grand Prix,Rubens Barrichello,Ferrari,9,6,0,1,3.0,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
+2005,17,Brazilian Grand Prix,Rubens Barrichello,Ferrari,9,6,0,1,3.0,4.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Jenson Button,BAR,4,7,0,1,-3.0,6.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
-2005,17,Brazilian Grand Prix,Ralf Schumacher,Toyota,10,8,0,1,2.0,4.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
+2005,17,Brazilian Grand Prix,Ralf Schumacher,Toyota,10,8,0,1,2.0,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Christian Klien,Red Bull,6,9,0,1,-3.0,7.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Takuma Sato,BAR,19,10,0,1,9.0,6.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Felipe Massa,Sauber,8,11,0,1,-3.0,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Jacques Villeneuve,Sauber,20,12,0,1,8.0,8.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
-2005,17,Brazilian Grand Prix,Jarno Trulli,Toyota,17,13,0,1,4.0,4.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
+2005,17,Brazilian Grand Prix,Jarno Trulli,Toyota,17,13,0,1,4.0,3.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Christijan Albers,Minardi,16,14,0,1,2.0,10.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Narain Karthikeyan,Jordan,15,15,0,1,0.0,9.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
 2005,17,Brazilian Grand Prix,Tiago Monteiro,Jordan,11,16,0,0,,9.0,interlagos,Autodromo José Carlos Pace,Brazil,-23.7036,-46.6997,Permanent,0,4.309,15.0,1.4,20.8,1,2000-2013
@@ -2126,23 +2106,23 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,18,Japanese Grand Prix,Mark Webber,Williams,7,4,0,1,3.0,5.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Jenson Button,BAR,2,5,0,1,-3.0,6.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,David Coulthard,Red Bull,6,6,0,1,0.0,7.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
-2005,18,Japanese Grand Prix,Michael Schumacher,Ferrari,14,7,0,1,7.0,3.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
-2005,18,Japanese Grand Prix,Ralf Schumacher,Toyota,1,8,0,1,-7.0,4.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
+2005,18,Japanese Grand Prix,Michael Schumacher,Ferrari,14,7,0,1,7.0,4.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
+2005,18,Japanese Grand Prix,Ralf Schumacher,Toyota,1,8,0,1,-7.0,3.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Christian Klien,Red Bull,4,9,0,1,-5.0,7.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Felipe Massa,Sauber,10,10,0,1,0.0,8.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
-2005,18,Japanese Grand Prix,Rubens Barrichello,Ferrari,9,11,0,1,-2.0,3.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
+2005,18,Japanese Grand Prix,Rubens Barrichello,Ferrari,9,11,0,1,-2.0,4.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Jacques Villeneuve,Sauber,8,12,0,1,-4.0,8.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Tiago Monteiro,Jordan,20,13,0,1,7.0,9.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Robert Doornbos,Minardi,15,14,0,1,1.0,10.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Narain Karthikeyan,Jordan,11,15,0,1,-4.0,9.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Christijan Albers,Minardi,13,16,0,1,-3.0,10.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Antônio Pizzonia,Williams,12,17,0,0,,5.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
-2005,18,Japanese Grand Prix,Jarno Trulli,Toyota,19,18,0,0,,4.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
+2005,18,Japanese Grand Prix,Jarno Trulli,Toyota,19,18,0,0,,3.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Juan Pablo Montoya,McLaren,18,19,0,0,,1.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,18,Japanese Grand Prix,Takuma Sato,BAR,5,20,0,0,,6.0,suzuka,Suzuka International Racing Course,Japan,34.8431,136.541,Permanent,0,5.807,18.0,0.0,19.4,0,2000-2013
 2005,19,Chinese Grand Prix,Fernando Alonso,Renault,1,1,1,1,0.0,1.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Kimi Räikkönen,McLaren,3,2,1,1,1.0,2.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
-2005,19,Chinese Grand Prix,Ralf Schumacher,Toyota,9,3,1,1,6.0,4.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
+2005,19,Chinese Grand Prix,Ralf Schumacher,Toyota,9,3,1,1,6.0,3.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Giancarlo Fisichella,Renault,2,4,0,1,-2.0,1.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Christian Klien,Red Bull,14,5,0,1,9.0,7.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Felipe Massa,Sauber,11,6,0,1,5.0,8.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
@@ -2154,28 +2134,28 @@ season,round,race_name,driver,constructor,grid,position,podium,finished,position
 2005,19,Chinese Grand Prix,Rubens Barrichello,Ferrari,8,12,0,1,-4.0,3.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Antônio Pizzonia,Williams,13,13,0,0,,5.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Robert Doornbos,Minardi,20,14,0,0,,10.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
-2005,19,Chinese Grand Prix,Jarno Trulli,Toyota,12,15,0,1,-3.0,4.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
+2005,19,Chinese Grand Prix,Jarno Trulli,Toyota,12,15,0,1,-3.0,3.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Christijan Albers,Minardi,18,16,0,0,,10.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Takuma Sato,BAR,17,17,0,0,,6.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Narain Karthikeyan,Jordan,15,18,0,0,,9.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Juan Pablo Montoya,McLaren,5,19,0,0,,2.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2005,19,Chinese Grand Prix,Michael Schumacher,Ferrari,6,20,0,0,,3.0,shanghai,Shanghai International Circuit,China,31.3389,121.22,Permanent,0,5.451,16.0,0.0,15.8,0,2000-2013
 2006,1,Bahrain Grand Prix,Fernando Alonso,Renault,4,1,1,1,3.0,1.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
-2006,1,Bahrain Grand Prix,Michael Schumacher,Ferrari,1,2,1,1,-1.0,3.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
+2006,1,Bahrain Grand Prix,Michael Schumacher,Ferrari,1,2,1,1,-1.0,4.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Kimi Räikkönen,McLaren,22,3,1,1,19.0,2.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Jenson Button,Honda,3,4,0,1,-1.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Juan Pablo Montoya,McLaren,5,5,0,1,0.0,2.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Mark Webber,Williams,7,6,0,1,1.0,5.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Nico Rosberg,Williams,12,7,0,1,5.0,5.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Christian Klien,Red Bull,8,8,0,1,0.0,7.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
-2006,1,Bahrain Grand Prix,Felipe Massa,Ferrari,2,9,0,1,-7.0,3.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
+2006,1,Bahrain Grand Prix,Felipe Massa,Ferrari,2,9,0,1,-7.0,4.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,David Coulthard,Red Bull,13,10,0,1,3.0,7.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Vitantonio Liuzzi,Toro Rosso,15,11,0,1,4.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Nick Heidfeld,BMW Sauber,10,12,0,1,-2.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Scott Speed,Toro Rosso,16,13,0,1,3.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
-2006,1,Bahrain Grand Prix,Ralf Schumacher,Toyota,17,14,0,1,3.0,4.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
+2006,1,Bahrain Grand Prix,Ralf Schumacher,Toyota,17,14,0,1,3.0,3.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Rubens Barrichello,Honda,6,15,0,1,-9.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
-2006,1,Bahrain Grand Prix,Jarno Trulli,Toyota,14,16,0,1,-2.0,4.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
+2006,1,Bahrain Grand Prix,Jarno Trulli,Toyota,14,16,0,1,-2.0,3.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Tiago Monteiro,MF1,19,17,0,1,2.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Takuma Sato,Super Aguri,20,18,0,1,2.0,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
 2006,1,Bahrain Grand Prix,Yuji Ide,Super Aguri,21,19,0,0,,11.0,bahrain,Bahrain International Circuit,Bahrain,26.0325,50.5106,Permanent,0,5.412,15.0,0.0,19.6,0,2000-2013
