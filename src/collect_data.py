@@ -188,21 +188,26 @@ def collect_weather():
         if (r.season, r.round) in done:
             continue
         has_time = isinstance(r.time_utc, str) and r.time_utc[:2].isdigit()
-        start = int(r.time_utc[:2]) if has_time else 13      # no start time -> assume 13:00 UTC
-        # Night races in the Americas (e.g. Las Vegas, 22:00 local) start on the NEXT day in UTC:
-        # local hour ≈ UTC hour + longitude/15 -> if that is negative, use the next UTC day.
-        day = pd.Timestamp(r.date) + pd.Timedelta(days=1 if start + r.lon / 15 < 0 else 0)
+        if has_time:
+            start, tz = int(r.time_utc[:2]), "GMT"
+            # Night races in the Americas (e.g. Las Vegas, 22:00 local) start on the NEXT day in UTC:
+            # local hour ≈ UTC hour + longitude/15 -> if that is negative, use the next UTC day.
+            day = pd.Timestamp(r.date) + pd.Timedelta(days=1 if start + r.lon / 15 < 0 else 0)
+        else:
+            # Older races (2000–2004) have no start time in the API. Races then usually started
+            # at 14:00 LOCAL time, so we ask Open-Meteo for local time (timezone=auto).
+            start, tz, day = 14, "auto", pd.Timestamp(r.date)
         js = get(METEO, {
             "latitude": r.lat, "longitude": r.lon,
             "start_date": day.strftime("%Y-%m-%d"), "end_date": day.strftime("%Y-%m-%d"),
-            "hourly": "precipitation,temperature_2m", "daily": "precipitation_sum", "timezone": "GMT",
+            "hourly": "precipitation,temperature_2m", "daily": "precipitation_sum", "timezone": tz,
         }, pause=0.15).json()
         hours = pd.DataFrame(js["hourly"])
         hours["hour"] = pd.to_datetime(hours["time"]).dt.hour
         window = hours[(hours["hour"] >= start) & (hours["hour"] < start + 2)]   # first ~2 race hours
         rows.append({
             "season": r.season, "round": r.round,
-            "start_hour_utc": start, "start_time_known": has_time,
+            "start_hour": start, "start_time_zone": "UTC" if has_time else "local", "start_time_known": has_time,
             "rain_race_mm": round(window["precipitation"].sum(), 2),
             "rain_day_mm": js["daily"]["precipitation_sum"][0],
             "temp_c": round(window["temperature_2m"].mean(), 1),

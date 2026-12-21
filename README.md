@@ -56,8 +56,8 @@ f1-grid-analysis/
 |---|---|
 | S1 – grid effect | Strong: Spearman ρ ≈ 0.77; podium rate front row 72 %, P7+ 2 %; 51.6 % of races won from pole. Each grid place back: −26 % podium odds. |
 | S2 – street circuits | **Not** more decisive than permanent tracks (no significant difference); clusters do not follow the street/permanent label. |
-| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.925, p = 0.04). |
-| S3 – rain | Slightly weaker link in wet races, but not significant after Holm correction. |
+| S3 – era | Grid **not** weaker since 2022 – rather slightly stronger (grid × era 2022–25: OR 0.926, p = 0.04). |
+| S3 – rain | Weaker link in wet races (ρ 0.73 vs. 0.77), significant after Holm correction (p = 0.012); model: grid × wet OR 1.06, p = 0.04. |
 | Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, ROC-AUC 0.935 (grid only: 0.930). |
 
 ## AI usage
