@@ -21,7 +21,7 @@ f1-grid-analysis/
 ├── src/collect_data.py     # step 1: collects all raw data -> data/raw/
 ├── data/raw/               # raw CSV files from the three sources
 ├── data/f1.db              # SQLite database (created in notebook 01)
-├── notebooks/              # 01 preparation · 02 EDA · 03 tests · 04 k-means · 05 model
+├── notebooks/              # 01 preparation · 02 EDA · 03 tests · 04 k-means · 05 model · 06 PostgreSQL
 ├── docs/                   # AI usage log, integration log
 └── presentation/           # slides for the final video
 ```
@@ -47,6 +47,7 @@ f1-grid-analysis/
 - [x] Statistical tests with Holm correction (`03_tests.ipynb`)
 - [x] k-means clustering of circuits (`04_kmeans.ipynb`)
 - [x] Logistic regression & evaluation on season 2025 (`05_model.ipynb`)
+- [ ] PostgreSQL database with joins, aggregations and window functions (`06_postgresql.ipynb` – run locally with your own PostgreSQL)
 - [ ] Final video presentation
 
 ## Main results

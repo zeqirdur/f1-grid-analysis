@@ -8,3 +8,5 @@ statsmodels
 scikit-learn
 folium
 jupyter
+sqlalchemy
+psycopg2-binary
