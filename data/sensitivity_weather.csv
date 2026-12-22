@@ -1,7 +1,7 @@
-data,wet threshold (mm),wet races,rho dry,rho wet,p (Fisher z)
-all races,0.2,106,0.774,0.733,0.0005
-all races,0.5,70,0.771,0.727,0.002
-all races,1.0,41,0.77,0.706,0.0007
-only races with known start time,0.2,84,0.776,0.748,0.0235
-only races with known start time,0.5,57,0.776,0.736,0.0077
-only races with known start time,1.0,32,0.775,0.709,0.0013
+data,wet threshold (mm),wet races,rho dry,rho wet,p (Fisher z),p (race level)
+all races,0.2,106,0.774,0.733,0.0005,0.1981
+all races,0.5,70,0.771,0.727,0.002,0.1893
+all races,1.0,41,0.77,0.706,0.0007,0.0163
+only races with known start time,0.2,84,0.776,0.748,0.0235,0.445
+only races with known start time,0.5,57,0.776,0.736,0.0077,0.1775
+only races with known start time,1.0,32,0.775,0.709,0.0013,0.0259

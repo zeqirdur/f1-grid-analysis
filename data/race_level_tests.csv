@@ -1,0 +1,6 @@
+test,group means,races,p,p (Holm),significant (α=0.05)
+ρ per race: dry vs wet,dry 0.779 | wet 0.747,432 | 70,0.18925756219656187,0.5677726865896856,False
+ρ per race: permanent vs street,permanent 0.777 | street 0.764,388 | 114,0.9151938156747441,0.9151938156747441,False
+ρ per race: eras,2000-2013 0.778 | 2014-2021 0.780 | 2022-2025 0.755,250 | 160 | 92,0.2796798966475087,0.5677726865896856,False
+positions gained per race: permanent vs street,permanent 1.791 | street 2.218,388 | 114,0.029543072666510396,0.11817229066604158,False
+front-row podium rate per race: eras,2000-2013 0.674 | 2014-2021 0.762 | 2022-2025 0.777,250 | 160 | 92,0.0025703709274913643,0.012851854637456821,True
