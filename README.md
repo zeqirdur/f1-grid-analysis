@@ -12,7 +12,7 @@ and does this differ between street and permanent circuits, regulation eras
 |---|---|---|
 | [Jolpica-F1 API](https://github.com/jolpica/jolpica-f1) (successor of Ergast) | Web API | Races, grid & finishing positions, constructors, points, circuit coordinates |
 | [Wikipedia – List of Formula One circuits](https://en.wikipedia.org/wiki/List_of_Formula_One_circuits) | Web scraping | Circuit type (street / race / road circuit), length, turns |
-| [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) | Web API | Rain and temperature at race start |
+| [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api) | Web API | Rain and temperature in the first two race hours (ERA5 reanalysis, `models=era5`) |
 
 ## Project structure
 
@@ -91,11 +91,11 @@ The saved output of notebook 06 shows the PostgreSQL version of the machine on w
 
 | Sub-question | Result |
 |---|---|
-| S1 – grid effect | Strong: Spearman ρ ≈ 0.77; podium rate front row 72 %, P7+ 2 %; 51.6 % of races won from pole. Each grid place back: −26 % podium **odds**. The grid is the strongest single factor (pseudo R² alone 0.40 vs. 0.34 for car strength); car strength adds important extra information. |
+| S1 – grid effect | Strong: Spearman ρ ≈ 0.77 (drivers who finish); podium rate front row 72 %, P7+ 2 %; 51.6 % of races won from pole. Each grid place back: −25 % podium **odds**. The grid is the strongest single factor (pseudo R² alone 0.40 vs. 0.34 for car strength); car strength adds important extra information. |
 | S2 – street circuits | **Not** more decisive than permanent tracks (no significant difference, pooled or per race); clusters do not follow the street/permanent label. |
-| S3 – era | Grid **not** weaker since 2022. The front row's podium rate rose from 67 % to 78 % (significant, also per race); the model interaction grid × era 2022–25 (OR 0.925) is only a trend (cluster-robust p = 0.14). |
-| S3 – rain | Weaker link in wet races (ρ 0.73 vs. 0.77), same direction in all sensitivity variants. Significant in the pooled test (Holm p = 0.012), but **not** with races as the unit (p = 0.19) or with cluster-robust errors (grid × wet p = 0.15) → a **trend**, not a confirmed effect. |
-| Model (test 2025) | Accuracy 92 %, precision 77 %, recall 67 %, F1 0.72, ROC-AUC 0.934, PR-AUC 0.77 (grid only: ROC-AUC 0.930). Pre-race model without weather: ROC-AUC 0.933 (no leakage effect). Rolling validation 2023–2025: ROC-AUC 0.92–0.93. |
+| S3 – era | Grid **not** weaker since 2022. The front row's podium rate rose from 67 % to 78 % (significant, also per race); the model interaction grid × era 2022–25 (OR 0.928) is only a trend (cluster-robust p = 0.16). |
+| S3 – rain | 62 wet races. Weaker link in wet races (ρ 0.74 vs. 0.77), same direction in all sensitivity variants, but **not significant**: pooled Fisher z after Holm p = 0.12, with races as the unit p = 0.21, model interaction grid × wet cluster-robust p = 0.37 → a **trend**, not a confirmed effect. |
+| Model (test 2025) | Accuracy 92 %, precision 76 %, recall 67 %, F1 0.71, ROC-AUC 0.933, PR-AUC 0.77 (grid only: ROC-AUC 0.930). Pre-race model without weather: ROC-AUC 0.933 (no leakage effect). Rolling validation 2023–2025: ROC-AUC 0.92–0.93. |
 
 All results are associations, not causal effects.
 

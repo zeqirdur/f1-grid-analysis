@@ -8,10 +8,10 @@ Chi2 podium x grid group 2000-2013,0,0,True
 Chi2 podium x grid group 2014-2021,9.7e-301,1.1e-299,True
 Chi2 podium x grid group 2022-2025,2.9e-171,2.3e-170,True
 ANOVA gained x circuit type,0.0013,0.0093,True
-Kruskal gained x circuit type,0.0044,0.022,True
+Kruskal gained x circuit type,0.0044,0.027,True
 Spearman grid~finish dry,0,0,True
-Spearman grid~finish wet,1.9e-182,1.7e-181,True
-Fisher z dry vs wet,0.0019,0.012,True
+Spearman grid~finish wet,1.9e-171,1.7e-170,True
+Fisher z dry vs wet,0.024,0.12,False
 Fisher z street vs permanent,0.13,0.5,False
 Fisher z 2000-2013 vs 2014-2021,0.45,0.9,False
 Fisher z 2014-2021 vs 2022-2025,0.24,0.73,False

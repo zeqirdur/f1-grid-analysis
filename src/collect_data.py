@@ -171,8 +171,21 @@ def collect_wikipedia():
 
 # --------------------------------------------------------------------------
 # 3. Open-Meteo Historical Weather API – one request per race
-#    Hourly precipitation (mm) and temperature (°C) in UTC on race day.
+#    Hourly precipitation (mm) and temperature (°C) around the race start.
+#    models=era5: the same reanalysis (ERA5, ~25 km) for all seasons 2000–2025.
+#    Without this parameter Open-Meteo uses "best match", which mixes in ECMWF IFS
+#    (9 km) from 2017 on, so the data source would change in the middle of the period.
 # --------------------------------------------------------------------------
+# The three Las Vegas night races start on Saturday 22:00 / 20:00 local time, i.e. on
+# Sunday in UTC. Jolpica's "date" field is not consistent for them (2023 and 2025 give
+# the UTC date, 2024 the local date), so the UTC start is set explicitly here.
+UTC_START_OVERRIDE = {
+    (2023, 21): "2023-11-19 06:00",   # Sat 18 Nov 2023, 22:00 local (UTC-8)
+    (2024, 22): "2024-11-24 06:00",   # Sat 23 Nov 2024, 22:00 local (UTC-8)
+    (2025, 22): "2025-11-23 04:00",   # Sat 22 Nov 2025, 20:00 local (UTC-8)
+}
+
+
 def collect_weather():
     print("\n[3/3] Open-Meteo weather")
     out = RAW / "weather.csv"
@@ -188,26 +201,31 @@ def collect_weather():
         if (r.season, r.round) in done:
             continue
         has_time = isinstance(r.time_utc, str) and r.time_utc[:2].isdigit()
-        if has_time:
-            start, tz = int(r.time_utc[:2]), "GMT"
-            # Night races in the Americas (e.g. Las Vegas, 22:00 local) start on the NEXT day in UTC:
-            # local hour ≈ UTC hour + longitude/15 -> if that is negative, use the next UTC day.
-            day = pd.Timestamp(r.date) + pd.Timedelta(days=1 if start + r.lon / 15 < 0 else 0)
+        if (r.season, r.round) in UTC_START_OVERRIDE:
+            start, tz = pd.Timestamp(UTC_START_OVERRIDE[(r.season, r.round)]), "GMT"
+        elif has_time:
+            start, tz = pd.Timestamp(f"{r.date} {r.time_utc[:2]}:00"), "GMT"
         else:
             # Older races (2000–2004) have no start time in the API. Races then usually started
             # at 14:00 LOCAL time, so we ask Open-Meteo for local time (timezone=auto).
-            start, tz, day = 14, "auto", pd.Timestamp(r.date)
+            start, tz = pd.Timestamp(f"{r.date} 14:00"), "auto"
+        # Open-Meteo's hourly precipitation is the sum of the PRECEDING hour: the value at 15:00
+        # covers 14:00–15:00. The first two race hours after a 14:00 start are therefore the
+        # values at 15:00 and 16:00 -> timestamps in (start, start + 2 h].
         js = get(METEO, {
-            "latitude": r.lat, "longitude": r.lon,
-            "start_date": day.strftime("%Y-%m-%d"), "end_date": day.strftime("%Y-%m-%d"),
+            "latitude": r.lat, "longitude": r.lon, "models": "era5",
+            "start_date": start.strftime("%Y-%m-%d"),
+            "end_date": (start + pd.Timedelta(days=1)).strftime("%Y-%m-%d"),
             "hourly": "precipitation,temperature_2m", "daily": "precipitation_sum", "timezone": tz,
         }, pause=0.15).json()
         hours = pd.DataFrame(js["hourly"])
-        hours["hour"] = pd.to_datetime(hours["time"]).dt.hour
-        window = hours[(hours["hour"] >= start) & (hours["hour"] < start + 2)]   # first ~2 race hours
+        hours["time"] = pd.to_datetime(hours["time"])
+        window = hours[(hours["time"] > start) & (hours["time"] <= start + pd.Timedelta(hours=2))]
+        assert len(window) == 2, (r.season, r.round)
         rows.append({
             "season": r.season, "round": r.round,
-            "start_hour": start, "start_time_zone": "UTC" if has_time else "local", "start_time_known": has_time,
+            "start_hour": start.hour, "start_time_zone": "UTC" if tz == "GMT" else "local",
+            "start_time_known": has_time,
             "rain_race_mm": round(window["precipitation"].sum(), 2),
             "rain_day_mm": js["daily"]["precipitation_sum"][0],
             "temp_c": round(window["temperature_2m"].mean(), 1),
